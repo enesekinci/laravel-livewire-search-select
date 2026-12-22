@@ -61,7 +61,7 @@ Boş options listesinde trigger disabled olur, **Boş** rozeti ve uyarı metni g
 Renk (opsiyonel):
 
 ```blade
-<x-search-select accent="#0b5cab" ... />
+<x-search-select accent="var(--color-brand)" ... />
 ```
 
 Alias: `<x-admin.search-select />` aynı componenti gösterir.

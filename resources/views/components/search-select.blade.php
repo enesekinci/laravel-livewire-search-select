@@ -5,7 +5,7 @@
     'emptyLabel' => '— Seçilmedi —',
     'emptyOptionsLabel' => 'Seçenek listesi boş',
     'nullable' => true,
-    'accent' => '#0b5cab',
+    'accent' => 'var(--color-brand, #0b5cab)',
     'teleport' => true,
     'disabled' => false,
 ])
